@@ -11,7 +11,7 @@ MATLAB code and example data for automatic detection of fin whale 20 Hz calls 
 
 ## Requirements
 
-- MATLAB R2020a or newer
+- MATLAB R2024a or newer
   - Required Toolboxes: Signal Processing, Image Processing
 - R 4.0.x or newer
   - Required libraries: stringr, suncalc, lubridate
